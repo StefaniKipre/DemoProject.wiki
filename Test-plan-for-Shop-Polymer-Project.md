@@ -42,7 +42,7 @@ Tools and resources
 
 •	Google Chrome
 
-•	Shop Polymer Project (https://shop.polymer-project.org/checkout)
+•	Shop Polymer Project (https://shop.polymer-project.org/)
 
 ***
 
