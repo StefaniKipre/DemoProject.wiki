@@ -16,10 +16,15 @@ This test plan outlines the automated tests designed to verify the core function
 Scope
  
 •	Verify product details (name, price, image) are displayed correctly within shadow DOM elements.
+
 •	Test adding product to shopping cart utilizing shadow DOM elements.
+
 •	Verify user interface elements like quantity selection or size options work as expected within shadow DOM boundaries.
+
 •	Check if cart items and details are presented accurately, considering shadow DOM usage.
+
 •	Check functionalities when updating cart quantities and adding or removing items to ensure interaction with shadow DOM elements.
+
 •	Verify the checkout flow and functionalities within the shadow DOM elements.
 
 | **Test Case Id** | **Title** | **Description** | **Expected result** | **Pass/Fail criteria** |
